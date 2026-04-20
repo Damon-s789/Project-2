@@ -1,0 +1,145 @@
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.product-details-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .product-details-layout {
+    flex-direction: row;
+  }
+}
+
+.product-gallery {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .product-gallery {
+    width: 50%;
+  }
+}
+
+.mySwiper {
+  border-radius: 1rem;
+  padding: 2rem;
+  background-color: white;
+  height: 400px;
+}
+
+.slide-content {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide-content img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.product-info-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-category-badge {
+  color: var(--accent);
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.detail-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.detail-rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.stars {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.reviews-count {
+  color: var(--text-secondary);
+}
+
+.detail-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--text-primary);
+}
+
+.detail-description {
+  margin-bottom: 2.5rem;
+}
+
+.description-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.detail-description p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.detail-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+@media (min-width: 640px) {
+  .detail-actions {
+    flex-direction: row;
+  }
+}
+
+.add-cart-large {
+  flex: 2;
+  gap: 0.5rem;
+  padding: 1rem;
+  font-size: 1.125rem;
+}
+
+.detail-wishlist-btn {
+  flex: 1;
+  gap: 0.5rem;
+  padding: 1rem;
+}
+
+.detail-wishlist-btn.active {
+  color: var(--danger);
+  border-color: var(--danger);
+}
